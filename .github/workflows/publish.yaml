@@ -23,7 +23,7 @@ jobs:
     runs-on: ubuntu-26.04
 
     steps:
-    - name: Trigger registration on sum.golang.org
+    - name: Trigger re-indexing on proxy.golang.org
       run: |
         repository=${{ github.repository }}
         tag=${{ github.event.release.tag_name }}
