@@ -31,7 +31,7 @@ jobs:
           --max-time 30 \
           --retry 5 \
           --retry-max-time 300 \
-          https://sum.golang.org/lookup/github.com/${repository,,}@${tag}
+          https://proxy.golang.org/github.com/${repository,,}/@v/${tag}.info
 
   publish-docker:
     name: Publish Docker image
